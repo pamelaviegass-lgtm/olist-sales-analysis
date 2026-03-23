@@ -104,11 +104,12 @@ streamlit run app/app.py
 ```bash
 olist-sales-analysis/
 │
-├── app/                # Aplicação Streamlit
+├── app/                # Aplicação Streamlit (dashboard)
 ├── data/
-│   ├── raw/            # Dados brutos
-│   └── processed/      # Dados tratados
-├── scripts/            # ETL e processamento
+│   ├── analysis/       # Análises exploratórias e insights
+│   ├── processed/      # Dados tratados
+│   └── raw/            # Dados brutos
+├── scripts/            # Pipeline ETL
 └── README.md
 ```
 
